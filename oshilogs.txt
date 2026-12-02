@@ -12,51 +12,49 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Meylia =====
-[1]Meylia      |22:05:29 | 01-12-2026| login OK @gmeyliaa | score=3750 rank=2133
-[1]Meylia      |22:05:29 | 01-12-2026| serverTime=2026-12-01T22:05:28.000Z local=2026-12-01T22:05:29.404Z
+[1]Meylia      |17:22:26 | 02-12-2026| login OK @gmeyliaa | score=3850 rank=2021
+[1]Meylia      |17:22:26 | 02-12-2026| serverTime=2026-12-02T17:22:26.000Z local=2026-12-02T17:22:26.204Z
 --> [1]Meylia menjalankan: Claim Daily
-[1]Meylia      |22:05:30 | 01-12-2026| daily: OK +10 poin score=3760
---> [1]Meylia menjalankan: Auto All Tasks (9 pending)
-[1]Meylia      |22:05:32 | 01-12-2026| [1/9] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/gmeyliaa/status/2127886206432272793
-[1]Meylia      |22:05:32 | 01-12-2026| delay 10s...
-[1]Meylia      |22:05:44 | 01-12-2026| [2/9] 826c8d44 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/gmeyliaa/status/2127886296045631541
-[1]Meylia      |22:05:44 | 01-12-2026| delay 10s...
-[1]Meylia      |22:05:56 | 01-12-2026| [3/9] 72965619 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/gmeyliaa/status/2127886313403418245
-[1]Meylia      |22:05:56 | 01-12-2026| delay 10s...
-[1]Meylia      |22:06:08 | 01-12-2026| [4/9] 8d0673cc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/gmeyliaa/status/2127886670554042536
-[1]Meylia      |22:06:08 | 01-12-2026| delay 10s...
-[1]Meylia      |22:06:19 | 01-12-2026| [5/9] 8ce4ff00 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/gmeyliaa/status/2127886433963298119
-[1]Meylia      |22:06:19 | 01-12-2026| delay 10s...
-[1]Meylia      |22:06:31 | 01-12-2026| [6/9] 4a2c2fc4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/gmeyliaa/status/2127886537338744774
-[1]Meylia      |22:06:31 | 01-12-2026| delay 10s...
-[1]Meylia      |22:06:42 | 01-12-2026| [7/9] 1b6a1e76 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/gmeyliaa/status/2127886824699231489
-[1]Meylia      |22:06:42 | 01-12-2026| delay 10s...
-[1]Meylia      |22:06:54 | 01-12-2026| [8/9] 435444af (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/gmeyliaa/status/2127886684094503316
-[1]Meylia      |22:06:54 | 01-12-2026| delay 10s...
-[1]Meylia      |22:07:05 | 01-12-2026| [9/9] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/gmeyliaa/status/2127886677974334085
-[1]Meylia      |22:07:05 | 01-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Meylia      |22:07:06 | 01-12-2026| [1/1] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127700602088309 | proof=https://x.com/gmeyliaa/status/2127886776014154759
+[1]Meylia      |17:22:27 | 02-12-2026| daily: OK +10 poin score=3860
+--> [1]Meylia menjalankan: Auto All Tasks (8 pending)
+[1]Meylia      |17:22:28 | 02-12-2026| [1/8] d0bee7be (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/gmeyliaa/status/2128177667798397306
+[1]Meylia      |17:22:28 | 02-12-2026| delay 10s...
+[1]Meylia      |17:22:39 | 02-12-2026| [2/8] 4dbb399e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/gmeyliaa/status/2128177433477404656
+[1]Meylia      |17:22:39 | 02-12-2026| delay 10s...
+[1]Meylia      |17:22:51 | 02-12-2026| [3/8] 29889954 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/gmeyliaa/status/2128177505517724341
+[1]Meylia      |17:22:51 | 02-12-2026| delay 10s...
+[1]Meylia      |17:23:02 | 02-12-2026| [4/8] ff371c30 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/gmeyliaa/status/2128177687354373369
+[1]Meylia      |17:23:02 | 02-12-2026| delay 10s...
+[1]Meylia      |17:23:13 | 02-12-2026| [5/8] a885951c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/gmeyliaa/status/2128177835551901225
+[1]Meylia      |17:23:13 | 02-12-2026| delay 10s...
+[1]Meylia      |17:23:24 | 02-12-2026| [6/8] 00f2659d (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/gmeyliaa/status/2128177609376136356
+[1]Meylia      |17:23:24 | 02-12-2026| delay 10s...
+[1]Meylia      |17:23:36 | 02-12-2026| [7/8] dffe85e8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/gmeyliaa/status/2128177736112183560
+[1]Meylia      |17:23:36 | 02-12-2026| delay 10s...
+[1]Meylia      |17:23:47 | 02-12-2026| [8/8] 38886cc5 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212810677847085 | proof=https://x.com/gmeyliaa/status/2128177775577980156
+[1]Meylia      |17:23:47 | 02-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Meylia      |17:23:48 | 02-12-2026| [1/1] d0bee7be (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"d0bee7be-502a-4980-92d1-bcaa5c8b48b3","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2128106778470854 | proof=https://x.com/gmeyliaa/status/2128177717749409135
 --> [1]Meylia menjalankan: Watch Anime
-[1]Meylia      |22:07:07 | 01-12-2026| watch: semua video sudah completed
+[1]Meylia      |17:23:48 | 02-12-2026| watch: semua video sudah completed
 --> [1]Meylia menjalankan: Read Article
-[1]Meylia      |22:07:08 | 01-12-2026| news: 35/35 artikel selesai dibaca
-[1]Meylia      |22:07:09 | 01-12-2026| mint eligibility: {"userId":"1621209539675832320","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@meyliaa","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":nu
-[1]Meylia      |22:07:09 | 01-12-2026| news: semua artikel sudah dibaca
+[1]Meylia      |17:23:49 | 02-12-2026| news: 35/35 artikel selesai dibaca
+[1]Meylia      |17:23:50 | 02-12-2026| mint eligibility: {"userId":"1621209539675832320","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@meyliaa","status":"unsubmitted","revision":"","submittedAt":null,"reviewedAt":nu
+[1]Meylia      |17:23:50 | 02-12-2026| news: semua artikel sudah dibaca
 --> [1]Meylia menjalankan: Quiz Anime
 --> [1]Meylia menjalankan: Music Missions (realtime, bisa lama!)
-[1]Meylia      |22:07:11 | 01-12-2026| music: kedua misi sudah tercapai, stop
-[1]Meylia      |22:07:11 | 01-12-2026| mission music-listens-10: sudah diklaim
-[1]Meylia      |22:07:11 | 01-12-2026| mission music-minutes-30: sudah diklaim
-[1]Meylia      |22:07:11 | 01-12-2026| mission anime-completed-3: sudah diklaim
+[1]Meylia      |17:23:51 | 02-12-2026| music: kedua misi sudah tercapai, stop
+[1]Meylia      |17:23:52 | 02-12-2026| mission music-listens-10: sudah diklaim
+[1]Meylia      |17:23:52 | 02-12-2026| mission music-minutes-30: sudah diklaim
+[1]Meylia      |17:23:52 | 02-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Meylia menjalankan: Claim Missions
-[1]Meylia      |22:07:11 | 01-12-2026| mission music-listens-10: sudah diklaim
-[1]Meylia      |22:07:11 | 01-12-2026| mission music-minutes-30: sudah diklaim
-[1]Meylia      |22:07:11 | 01-12-2026| mission anime-completed-3: sudah diklaim
+[1]Meylia      |17:23:52 | 02-12-2026| mission music-listens-10: sudah diklaim
+[1]Meylia      |17:23:52 | 02-12-2026| mission music-minutes-30: sudah diklaim
+[1]Meylia      |17:23:52 | 02-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Meylia menjalankan: Check Eligibility
 
 --- eligibility [1]Meylia ---
-  @gmeyliaa | score=3750 rank=2133
-  tasks    [############--------] 13/22
+  @gmeyliaa | score=3850 rank=2021
+  tasks    [############--------] 12/20
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -67,17 +65,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Meylia menjalankan: Read Manga
-[1]Meylia      |22:07:14 | 01-12-2026| manga: 0/13 chapter belum completed
+[1]Meylia      |17:23:54 | 02-12-2026| manga: 0/13 chapter belum completed
 --> [1]Meylia menjalankan: Get Gift
-[1]Meylia      |22:07:16 | 01-12-2026| gift: 3/12 belum diterima
-[1]Meylia      |22:07:17 | 01-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Meylia      |22:07:19 | 01-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Meylia      |22:07:22 | 01-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Meylia      |17:23:57 | 02-12-2026| gift: 3/12 belum diterima
+[1]Meylia      |17:23:57 | 02-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Meylia      |17:24:00 | 02-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Meylia      |17:24:02 | 02-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Meylia menjalankan: Setup Profile
-[1]Meylia      |22:07:24 | 01-12-2026| profile: bio="https://x.com/gmeyliaa" fav=yuki rewardAt=1791682011
-[1]Meylia      |22:07:24 | 01-12-2026| profile: bonus sudah diklaim, skip
+[1]Meylia      |17:24:05 | 02-12-2026| profile: bio="https://x.com/gmeyliaa" fav=yuki rewardAt=1791682011
+[1]Meylia      |17:24:05 | 02-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Meylia menjalankan: Bind Wallet
-[1]Meylia      |22:07:25 | 01-12-2026| wallet: sudah terikat 9JQUNRx1qS... (solana)
+[1]Meylia      |17:24:06 | 02-12-2026| wallet: sudah terikat 9JQUNRx1qS... (solana)
 
 == RINGKASAN ==
-- Meylia: daily=claimed | tasks OK 10/10 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Meylia: daily=claimed | tasks OK 9/9 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
